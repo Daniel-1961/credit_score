@@ -1,0 +1,28 @@
+# --- Python byproducts ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Virtual environment (each person creates their own) ---
+.venv/
+venv/
+
+# --- Secrets ---
+.env
+
+# --- Data: too large for git, and downloaded from Kaggle instead ---
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Experiment tracking & saved models (added later in the project) ---
+mlruns/
+models/*.pkl
+
+# --- OS / editor clutter ---
+.DS_Store
