@@ -1,0 +1,18 @@
+# --- Data handling ---
+pandas>=2.2
+numpy>=1.26
+
+# --- Visualization (EDA) ---
+matplotlib>=3.8
+seaborn>=0.13
+
+# --- Machine learning ---
+scikit-learn>=1.5
+
+# --- Notebooks ---
+jupyter>=1.0
+ipykernel>=6.29
+
+# --- Testing & code quality ---
+pytest>=8.0
+flake8>=7.0
